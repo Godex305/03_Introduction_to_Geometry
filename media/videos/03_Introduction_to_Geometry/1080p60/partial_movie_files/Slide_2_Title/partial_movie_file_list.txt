@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/03_Introduction_to_Geometry/media/videos/03_Introduction_to_Geometry/1080p60/partial_movie_files/Slide_2_Title/3581103318_2133004740_223132457.mp4'
+file 'file:/Users/godex305/manimations/03_Introduction_to_Geometry/media/videos/03_Introduction_to_Geometry/1080p60/partial_movie_files/Slide_2_Title/2482139977_1940259050_2137023932.mp4'
+file 'file:/Users/godex305/manimations/03_Introduction_to_Geometry/media/videos/03_Introduction_to_Geometry/1080p60/partial_movie_files/Slide_2_Title/2482139977_552042044_1067720243.mp4'
+file 'file:/Users/godex305/manimations/03_Introduction_to_Geometry/media/videos/03_Introduction_to_Geometry/1080p60/partial_movie_files/Slide_2_Title/2482139977_375769990_3319138581.mp4'
+file 'file:/Users/godex305/manimations/03_Introduction_to_Geometry/media/videos/03_Introduction_to_Geometry/1080p60/partial_movie_files/Slide_2_Title/2482139977_2688965532_2064593580.mp4'

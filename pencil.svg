@@ -1,0 +1,16 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pencil body -->
+  <rect x="40" y="20" width="110" height="20" fill="#F4C430" stroke="black" stroke-width="3"/>
+
+  <!-- Pencil tip -->
+  <polygon points="150,20 190,30 150,40" fill="#D2B48C" stroke="black" stroke-width="3"/>
+
+  <!-- Graphite point -->
+  <polygon points="180,27 190,30 180,33" fill="black"/>
+
+  <!-- Eraser -->
+  <rect x="20" y="20" width="20" height="20" fill="#FF6F91" stroke="black" stroke-width="3"/>
+
+  <!-- Metal band -->
+  <rect x="40" y="20" width="10" height="20" fill="#C0C0C0" stroke="black" stroke-width="2"/>
+</svg>
